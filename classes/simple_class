@@ -1,0 +1,13 @@
+class Dog:
+    def __init__(self, name, breed):
+        self.name = name
+        self.breed = breed
+    
+    def bark():
+        print("Wuve Wuve !!! ")
+
+dog1 = Dog("Naava", "Country")
+dog2 = Dog("Blacko", "Country")
+
+print(f"Dog 1 name: {dog1.name}, Breed: {dog1.breed}")
+print(f"Dog 2 name: {dog2.name}, Breed: {dog2.breed}")
